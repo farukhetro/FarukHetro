@@ -33,8 +33,8 @@ I am **Md Faruk Abdulla (Al-Amin)**, based in Dubai, UAE.
   <a href="https://byfarukabdulla.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-byfarukabdulla.vercel.app-2C3480?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
   </a>
-  <a href="mailto:byfarukabdulla@proton.me">
-    <img src="https://img.shields.io/badge/ProtonMail-byfarukabdulla@proton.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
+  <a href="mailto:byfarukabdulla@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-byfarukabdulla@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://substack.com/@byfarukabdulla">
     <img src="https://img.shields.io/badge/Substack-@byfarukabdulla-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack" />
