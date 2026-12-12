@@ -25,15 +25,9 @@
 
 I am **Md Faruk Abdulla (Al-Amin)**, based in Dubai, UAE.
 
-I'm not a guru — just a man who has failed and learned **Sales** through real experience.
-
-* 📩 **Email:** [byfarukabdulla@proton.me](mailto:byfarukabdulla@proton.me)
-
 ---
 
 ### 📬 Contact & Connect
-
-Want to talk about sales or just say hello? Reach out here:
 
 <p align="center">
   <a href="https://byfarukabdulla.vercel.app">
