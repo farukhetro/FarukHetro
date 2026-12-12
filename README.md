@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Profile Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:15803D,50:16A34A,100:EA580C&height=200&section=header&text=Md%20Faruk%20Abdulla&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=45" width="100%" alt="Md Faruk Abdulla Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=Md%20Faruk%20Abdulla&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=45" width="100%" alt="Md Faruk Abdulla Banner" />
 
 <!-- Typing Animated Banner -->
 <a href="https://byfarukabdulla.vercel.app">
@@ -46,5 +46,5 @@ I am **Md Faruk Abdulla (Al-Amin)**, based in Dubai, UAE.
 
 <!-- Footer Wave Decoration -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:15803D,50:16A34A,100:EA580C&height=90&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=90&section=footer" width="100%" alt="Footer Wave" />
 </div>
