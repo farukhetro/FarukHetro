@@ -31,19 +31,7 @@ I am **Md Faruk Abdulla (known as Al-Amin)** — a Dubai-based B2B founder turni
 * 🎯 **Practical sales systems** — no theory, no fluff
 * 📈 **Client acquisition & deal closing** — real, tested workflows
 * 🔔 **Follow & Subscribe** to learn how to get sales
-* 📩 **Collabs & Inquiries:** [byfarukabdulla@proton.me](mailto:byfarukabdulla@proton.me)
-
----
-
-### ☕ Donate / Support Me
-
-If any of my open-source tools, scripts, or writing have brought you value, saved you time, or inspired your build, you can support my independent work! Every coffee keeps the servers running and fuels the next launch.
-
-<div align="center">
-  <a href="https://ko-fi.com/byfarukabdulla" target="_blank">
-    <img src="https://img.shields.io/badge/Support%20Me%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support Me on Ko-fi" />
-  </a>
-</div>
+* 📩 **Collabs & Inquiries:** [byfarukabdulla@proton.me](mailto:byfarukabdulla@proton.me) Interested? I'd be happy to help, and it's completely free!
 
 ---
 
